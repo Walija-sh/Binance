@@ -219,7 +219,7 @@ main{
     }
     .main-img{
         width: 100%;
-        max-width: 360px;
+        max-width: none;
         align-self: flex-end;
         justify-self: center;
     }
